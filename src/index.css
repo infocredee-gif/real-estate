@@ -158,6 +158,28 @@ button {
   background: var(--border);
 }
 
+.property-header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.property-header-actions button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.property-header-actions button:not(.logout-button) {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.property-header-actions button:not(.logout-button):hover {
+  background: var(--accent-hover);
+}
+
 .property-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -182,14 +204,122 @@ button {
   color: var(--accent);
 }
 
-.property-area {
-  margin: 0;
+.property-area,
+.property-layout {
+  margin: 0 0 4px;
   font-size: 14px;
   color: var(--text);
 }
 
-.loading-text {
+.property-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.secondary-button {
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-bg);
+  color: var(--text-h);
+}
+
+.secondary-button:hover {
+  background: var(--border);
+}
+
+.danger-button {
+  padding: 8px 14px;
+  border: 1px solid var(--danger);
+  border-radius: 8px;
+  background: var(--card-bg);
+  color: var(--danger);
+}
+
+.danger-button:hover {
+  background: var(--danger);
+  color: #fff;
+}
+
+.loading-text,
+.empty-text {
   text-align: center;
-  margin-top: 64px;
+  margin: 32px 0;
   color: var(--text);
+}
+
+/* 物件登録・編集フォーム(モーダル) */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 10;
+}
+
+.property-form {
+  width: 100%;
+  max-width: 400px;
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.property-form h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.property-form label {
+  font-size: 14px;
+  margin-top: 12px;
+  color: var(--text-h);
+}
+
+.property-form input {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+}
+
+.property-form input:focus {
+  border-color: var(--accent);
+}
+
+.property-form-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.property-form-actions button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.property-form-actions button[type='submit'] {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+}
+
+.property-form-actions button[type='submit']:hover {
+  background: var(--accent-hover);
+}
+
+.property-form-actions button[type='submit']:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
 }
