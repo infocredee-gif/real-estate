@@ -19,6 +19,11 @@ Supabase の認証機能を備えた不動産管理 Web アプリケーション
 Supabase の Project URL・Publishable key は `.env` で管理し、`.gitignore` で Git 管理対象外にする。
 `.env.example` にキー名のみのひな形を用意しているので、新規環境構築時はこれをコピーして値を設定する。
 
+## デプロイ情報
+
+- 本番URL: https://real-estate-git-main-infocredee.vercel.app
+- Supabaseプロジェクト名: infocredee-gif's Project
+
 ## コーディング規約
 
 - コメントは日本語で書く
